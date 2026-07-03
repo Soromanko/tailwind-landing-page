@@ -88,8 +88,8 @@
 $navLinks = [
     ['label' => 'Home',     'href' => '#Home'],
     ['label' => 'Destinations', 'href' => '#Destinations'],
-    ['label' => 'About',    'href' => '#About'],
 ];
+$showGetInTouch = false;
 
 include 'nav.php';
 ?>
@@ -126,11 +126,10 @@ include 'nav.php';
             <p class="text-[var(--text-muted)]">Choose a path to explore my specific works.</p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <div class="grid md:grid-cols-2 gap-8 lg:gap-15">
 
-            <a href="#" class="group relative block h-[500px] overflow-hidden transition-transform duration-500 hover:-translate-y-2">
-                <img src="img/portfolio_card_image.jfif" alt="Tech Portfolio" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-70 group-hover:scale-105 transition-all duration-500">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+            <a href="#" class="group relative block h-[500px] overflow-hidden bg-black transition-transform duration-500 hover:-translate-y-2">
+                <img src="img/portfolio_card_image.jfif" alt="Tech Portfolio" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500">
                 <div class="absolute inset-x-0 bottom-0 p-10 flex flex-col items-start">
                     <h3 class="font-['Playfair_Display'] text-4xl text-white mb-2">Tech Portfolio</h3>
                     <p class="text-white/60 mb-6 max-w-sm">Web development, embedded electronics, and DIY hardware.</p>
@@ -138,9 +137,8 @@ include 'nav.php';
                 </div>
             </a>
 
-            <a href="#" class="group relative block h-[500px] overflow-hidden transition-transform duration-500 hover:-translate-y-2">
-                <img src="img/gallery_card_image.jpg" alt="Tech Portfolio" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-70 group-hover:scale-105 transition-all duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+            <a href="#" class="group relative block h-[500px] overflow-hidden bg-black transition-transform duration-500 hover:-translate-y-2">
+                <img src="img/gallery_card_image.jpg" alt="Gallery" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-90 group-hover:scale-105 transition-all duration-500">
                 <div class="absolute inset-x-0 bottom-0 p-10 flex flex-col items-start">
                     <h3 class="font-['Playfair_Display'] text-4xl text-white mb-2">Photography</h3>
                     <p class="text-white/60 mb-6 max-w-sm">Stars above, architecture below.</p>
@@ -151,6 +149,6 @@ include 'nav.php';
     </div>
 </section>
 
-
+<?php include 'footer.php'; ?>
 </body>
 </html>
